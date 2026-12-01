@@ -1,19 +1,6 @@
 [
   {
     "rank": 1,
-    "ip": "218.52.200.62",
-    "port": "1080",
-    "fullAddress": "socks5://218.52.200.62:1080",
-    "type": "socks5",
-    "protocol": "SOCKS5",
-    "country": "KR",
-    "anonymity": "High Anonymous",
-    "uptime": "100.00%",
-    "responseTime": "2.3s",
-    "lastChecked": "2d ago"
-  },
-  {
-    "rank": 2,
     "ip": "168.110.106.228",
     "port": "20202",
     "fullAddress": "http://168.110.106.228:20202",
@@ -22,24 +9,11 @@
     "country": "KR",
     "anonymity": "High Anonymous",
     "uptime": "100.00%",
-    "responseTime": "1.9s",
-    "lastChecked": "1d ago"
+    "responseTime": "1.6s",
+    "lastChecked": "28m ago"
   },
   {
-    "rank": 3,
-    "ip": "43.108.84.178",
-    "port": "1080",
-    "fullAddress": "socks5://43.108.84.178:1080",
-    "type": "socks5",
-    "protocol": "SOCKS5",
-    "country": "KR",
-    "anonymity": "High Anonymous",
-    "uptime": "100.00%",
-    "responseTime": "10.0s",
-    "lastChecked": "1d ago"
-  },
-  {
-    "rank": 4,
+    "rank": 2,
     "ip": "144.24.72.155",
     "port": "20202",
     "fullAddress": "socks5://144.24.72.155:20202",
@@ -49,10 +23,23 @@
     "anonymity": "High Anonymous",
     "uptime": "100.00%",
     "responseTime": "7.0s",
-    "lastChecked": "17h ago"
+    "lastChecked": "2d ago"
   },
   {
-    "rank": 5,
+    "rank": 3,
+    "ip": "59.15.44.65",
+    "port": "3128",
+    "fullAddress": "http://59.15.44.65:3128",
+    "type": "http",
+    "protocol": "HTTP",
+    "country": "KR",
+    "anonymity": "High Anonymous",
+    "uptime": "100.00%",
+    "responseTime": "1.3s",
+    "lastChecked": "1h ago"
+  },
+  {
+    "rank": 4,
     "ip": "183.106.215.208",
     "port": "1080",
     "fullAddress": "socks5://183.106.215.208:1080",
@@ -60,8 +47,21 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "76.47%",
+    "uptime": "72.22%",
     "responseTime": "3.5s",
-    "lastChecked": "1d ago"
+    "lastChecked": "4h ago"
+  },
+  {
+    "rank": 5,
+    "ip": "218.52.200.62",
+    "port": "1080",
+    "fullAddress": "socks5://218.52.200.62:1080",
+    "type": "socks5",
+    "protocol": "SOCKS5",
+    "country": "KR",
+    "anonymity": "High Anonymous",
+    "uptime": "66.67%",
+    "responseTime": "2.3s",
+    "lastChecked": "23h ago"
   }
 ]
