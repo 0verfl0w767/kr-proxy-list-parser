@@ -10,7 +10,7 @@
     "anonymity": "High Anonymous",
     "uptime": "79.89%",
     "responseTime": "4.3s",
-    "lastChecked": "15h ago"
+    "lastChecked": "1d ago"
   },
   {
     "rank": 2,
@@ -21,9 +21,9 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "65.22%",
+    "uptime": "66.67%",
     "responseTime": "3.3s",
-    "lastChecked": "2d ago"
+    "lastChecked": "10h ago"
   },
   {
     "rank": 3,
@@ -34,25 +34,12 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "34.15%",
-    "responseTime": "6.0s",
-    "lastChecked": "2d ago"
+    "uptime": "35.71%",
+    "responseTime": "5.9s",
+    "lastChecked": "2h ago"
   },
   {
     "rank": 4,
-    "ip": "43.128.144.133",
-    "port": "18080",
-    "fullAddress": "http://43.128.144.133:18080",
-    "type": "http",
-    "protocol": "HTTP",
-    "country": "KR",
-    "anonymity": "High Anonymous",
-    "uptime": "30.77%",
-    "responseTime": "3.1s",
-    "lastChecked": "2d ago"
-  },
-  {
-    "rank": 5,
     "ip": "221.133.129.35",
     "port": "1080",
     "fullAddress": "socks5://221.133.129.35:1080",
@@ -62,6 +49,19 @@
     "anonymity": "High Anonymous",
     "uptime": "23.53%",
     "responseTime": "3.3s",
-    "lastChecked": "1d ago"
+    "lastChecked": "2d ago"
+  },
+  {
+    "rank": 5,
+    "ip": "183.98.112.223",
+    "port": "1080",
+    "fullAddress": "socks5://183.98.112.223:1080",
+    "type": "socks5",
+    "protocol": "SOCKS5",
+    "country": "KR",
+    "anonymity": "High Anonymous",
+    "uptime": "20.00%",
+    "responseTime": "4.8s",
+    "lastChecked": "2d ago"
   }
 ]
