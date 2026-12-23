@@ -10,7 +10,7 @@
     "anonymity": "High Anonymous",
     "uptime": "80.00%",
     "responseTime": "4.3s",
-    "lastChecked": "15h ago"
+    "lastChecked": "1d ago"
   },
   {
     "rank": 2,
@@ -21,9 +21,9 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "66.67%",
-    "responseTime": "3.3s",
-    "lastChecked": "2d ago"
+    "uptime": "68.00%",
+    "responseTime": "3.2s",
+    "lastChecked": "10h ago"
   },
   {
     "rank": 3,
@@ -34,9 +34,9 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "35.71%",
+    "uptime": "34.88%",
     "responseTime": "5.9s",
-    "lastChecked": "2d ago"
+    "lastChecked": "2h ago"
   },
   {
     "rank": 4,
@@ -49,7 +49,7 @@
     "anonymity": "High Anonymous",
     "uptime": "22.22%",
     "responseTime": "3.3s",
-    "lastChecked": "1d ago"
+    "lastChecked": "2d ago"
   },
   {
     "rank": 5,
@@ -62,6 +62,6 @@
     "anonymity": "High Anonymous",
     "uptime": "11.76%",
     "responseTime": "2.0s",
-    "lastChecked": "2d ago"
+    "lastChecked": "3d ago"
   }
 ]
