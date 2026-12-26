@@ -1,6 +1,19 @@
 [
   {
     "rank": 1,
+    "ip": "221.167.189.46",
+    "port": "8080",
+    "fullAddress": "http://221.167.189.46:8080",
+    "type": "http",
+    "protocol": "HTTP",
+    "country": "KR",
+    "anonymity": "High Anonymous",
+    "uptime": "100.00%",
+    "responseTime": "6.7s",
+    "lastChecked": "16h ago"
+  },
+  {
+    "rank": 2,
     "ip": "121.169.46.116",
     "port": "1090",
     "fullAddress": "socks5://121.169.46.116:1090",
@@ -10,10 +23,10 @@
     "anonymity": "High Anonymous",
     "uptime": "80.11%",
     "responseTime": "4.3s",
-    "lastChecked": "14h ago"
+    "lastChecked": "1d ago"
   },
   {
-    "rank": 2,
+    "rank": 3,
     "ip": "183.106.215.208",
     "port": "1080",
     "fullAddress": "socks5://183.106.215.208:1080",
@@ -21,12 +34,12 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "68.00%",
-    "responseTime": "3.2s",
-    "lastChecked": "2d ago"
+    "uptime": "69.23%",
+    "responseTime": "3.3s",
+    "lastChecked": "9h ago"
   },
   {
-    "rank": 3,
+    "rank": 4,
     "ip": "152.70.237.238",
     "port": "3128",
     "fullAddress": "socks5://152.70.237.238:3128",
@@ -34,12 +47,12 @@
     "protocol": "SOCKS5",
     "country": "KR",
     "anonymity": "High Anonymous",
-    "uptime": "34.88%",
-    "responseTime": "5.9s",
-    "lastChecked": "2d ago"
+    "uptime": "36.36%",
+    "responseTime": "6.1s",
+    "lastChecked": "1h ago"
   },
   {
-    "rank": 4,
+    "rank": 5,
     "ip": "43.155.215.149",
     "port": "20000",
     "fullAddress": "socks5://43.155.215.149:20000",
@@ -49,19 +62,6 @@
     "anonymity": "High Anonymous",
     "uptime": "17.07%",
     "responseTime": "2.7s",
-    "lastChecked": "17h ago"
-  },
-  {
-    "rank": 5,
-    "ip": "58.234.114.199",
-    "port": "1080",
-    "fullAddress": "socks5://58.234.114.199:1080",
-    "type": "socks5",
-    "protocol": "SOCKS5",
-    "country": "KR",
-    "anonymity": "High Anonymous",
-    "uptime": "11.11%",
-    "responseTime": "2.0s",
     "lastChecked": "1d ago"
   }
 ]
